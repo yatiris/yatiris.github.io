@@ -3,6 +3,7 @@ title: "Desarrollo de un modelo de Segmentación de Dispositivos para el Tratami
 description: Tesis de grado de David Burckhardt y Martin Vazquez Arispe, dirigida por el Dr. Ignacio Larrabide y por la Dra. Romina Muñoz
 header-img: images/tesis-grado/2024-burckarispe.png
 categories: tesis-grado
+thesis_sort_date: "2024-10-25"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/...).*
 

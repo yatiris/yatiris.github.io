@@ -3,6 +3,7 @@ title: Técnicas de análisis y cuantificación en imagen médica en el estudio 
 description: Tesis de grado de Delfina Braggio, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2016-braggio.png
 categories: tesis-grado
+thesis_sort_date: "2016-03-01"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/dec0d8e8-d96b-4176-abaa-5c771db62c8e).*

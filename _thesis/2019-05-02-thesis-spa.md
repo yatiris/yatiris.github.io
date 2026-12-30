@@ -3,6 +3,7 @@ title: Herramienta para el análisis de imágenes de tomografías computadas par
 description: Tesis de grado de Ramiro Diaz y Bruno Rudenick, dirigida por la Dra. Mariana del Fresno y el Dr. Damian Craiem (IMETTyB, Univ. Favaloro - CONICET) 
 header-img: images/tesis-grado/2019-diaz.jpg
 categories: tesis-grado
+thesis_sort_date: "2019-05-02"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/e1e1db48-f4a4-4b4c-b305-914b4f2bf13f).*
 

@@ -3,6 +3,7 @@ title: Interoperabilidad de documentos clínicos utilizando estándares de salud
 description: Tesis de grado de Diego Martín Gogorza y José Ignacio Irumberry, dirigida por la Dra. Mariana del Fresno y el Ing. Emanuel Arguiñarena
 header-img: images/tesis-grado/2019-gogorza.jpg
 categories: tesis-grado
+thesis_sort_date: "2019-05-01"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/47998c0e-06a9-4ec6-b8f5-90e006e4f29d).*
 

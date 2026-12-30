@@ -3,6 +3,7 @@ title: Modificación de sistema de física en la simulación de imágenes de ult
 description: Tesis de grado de Tomás Pérez Cambet, dirigida por el Dr. Ignacio Larrabide y el Ing. Santiago Vitale
 header-img: images/tesis-grado/2020-cambet.png
 categories: tesis-grado
+thesis_sort_date: "2020-05"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/a6e39c85-4976-4f56-8df9-2f05a9321582).*
 

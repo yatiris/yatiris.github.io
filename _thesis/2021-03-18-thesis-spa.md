@@ -3,6 +3,7 @@ title: Caracterización de asimetrías en hipocampos usando técnicas de intelig
 description: Tesis de grado de Francisco Iarussi, dirigida por el Dr. Ignacio Larrabide y el Dr. Emmanuel Iarussi, con colaboración del Dr. José Ignacio Orlando
 header-img: images/tesis-grado/2021-iarussi.png
 categories: tesis-grado
+thesis_sort_date: "2020-12"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/3e69de90-66c8-4b6b-abc9-b3bf8014f8c7).*

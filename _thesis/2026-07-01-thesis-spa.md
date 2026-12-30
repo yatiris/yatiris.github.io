@@ -3,6 +3,7 @@ title: "Interfaces cerebro-computadora y desarrollo de aplicaciones innovadoras 
 description: Tesis de grado de Pedro Jossi y Robertino Agnone Cóccaro, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2026-07-jossi-agnone-idun-guardian.png
 categories: tesis-grado
+thesis_sort_date: "2026-07-03"
 ---
 
 <div class="image-post-container">

@@ -3,6 +3,7 @@ title: Aprendizaje automático para asistencia al diagnóstico de enfermedades v
 description: Tesis doctoral de José Ignacio Orlando, dirigida por el Dr. Matthew Blaschko y la Dra. Mariana del Fresno
 header-img: images/tesis-grado/2017-orlando.png
 categories: tesis-doctorado
+thesis_sort_date: "2017-09-11"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/34eefc42-884c-42d3-81a5-cde93d25e2dd).*
 

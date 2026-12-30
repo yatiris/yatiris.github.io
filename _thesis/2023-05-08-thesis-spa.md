@@ -3,6 +3,7 @@ title: "Aplicación web para gestión y detección de retinopatía diabética"
 description: Tesis de grado de Roberto Marcos, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2023-marcos.png
 categories: tesis-grado
+thesis_sort_date: "2023-03"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/03a2bf30-2b3f-4897-ad65-3e4bb3c651a4).*
 

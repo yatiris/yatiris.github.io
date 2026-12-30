@@ -3,6 +3,7 @@ title: Desarrollo de técnicas computacionales para la detección de cambios mor
 description: Tesis doctoral de Hernán Külsgaard, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2022-hernan.png
 categories: tesis-doctorado
+thesis_sort_date: "2022-07-13"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/e7060553-1ba6-4406-9807-40aaa9924a35).*

@@ -3,6 +3,7 @@ title: "Simetrías en Estructuras Cerebrales Anatómicas"
 description: Tesis de grado de Facundo Paz Abella, dirigida por el Dr. Ignacio Larrabide y por la Dra. Delfina Braggio
 header-img: images/tesis-grado/2025-05-pazabella.png
 categories: tesis-grado
+thesis_sort_date: "2025-06-06"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/...).*
 

@@ -3,6 +3,7 @@ title: Herramienta móvil para la segmentación asistida y análisis de imágene
 description: Tesis de grado de María Cecilia Sachetti, dirigida por la Dra. Mariana del Fresno y el Dr. Lucas Lo Vercio
 header-img: images/tesis-grado/2018-sachetti.jpg
 categories: tesis-grado
+thesis_sort_date: "2018-06-01"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/4ff7f285-8209-46a7-9036-a9658bd08d56).*
 

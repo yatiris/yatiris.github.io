@@ -3,6 +3,7 @@ title: Algoritmos de aprendizaje profundo para soporte al diagnóstico de la ret
 description: Tesis de grado de Tomás Castilla, dirigida por el Dr. José Ignacio Orlando y el Dr. Ignacio Larrabide.
 header-img: images/tesis-grado/2021-castilla.png
 categories: tesis-grado
+thesis_sort_date: "2021-10-07"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/e373670e-041f-42f1-a660-3d8f9fc01dc2).*

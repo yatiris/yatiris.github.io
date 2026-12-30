@@ -3,6 +3,7 @@ title: Modelos de simulación de dispositivos intrasaculares para el tratamiento
 description: Tesis doctoral de Romina Muñoz, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2022-munioz.png
 categories: tesis-doctorado
+thesis_sort_date: "2022-03-04"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/13cf023d-c2e8-4d92-a8cd-6ac5b445bf13).*
 

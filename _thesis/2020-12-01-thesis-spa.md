@@ -3,6 +3,7 @@ title: Software de análisis de secuencias de ADN para la asignación de genotip
 description: Tesis de grado de Paula Villanueva, dirigida por el Dr. Ignacio Larrabide y la Dra. Marcela Alicia Juliarena
 header-img: images/tesis-grado/2020-villanueva.png
 categories: tesis-grado
+thesis_sort_date: "2020-12-01"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/877a0fe1-74c0-4289-8639-dc7da45055ec).*

@@ -3,6 +3,7 @@ title: Modelos generativos de aprendizaje antagónico desapareado para la simula
 description: Tesis doctoral de Santiago Vitale, dirigida por el Dr. Ignacio Larrabide y José Ignacio Orlando
 header-img: images/tesis-grado/2023-vitale.png
 categories: tesis-doctorado
+thesis_sort_date: "2023-06-27"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/bitstreams/5051f0ff-91fe-4b71-80f7-97e023d7f4fa/download).*
 

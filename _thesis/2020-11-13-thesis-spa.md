@@ -3,6 +3,7 @@ title: Una aplicación web para el soporte al workflow científico en el estudio
 description: Tesis de grado de Juan Martín Tosini, dirigida por el Dr. Carlos Alberto Bulant y el Dr. Hugo Luis Manterola
 header-img: images/tesis-grado/2020-tosini.png
 categories: tesis-grado
+thesis_sort_date: "2020-11-13"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/cda9c6dd-e394-4c26-a627-b05e7251a4d6).*
 

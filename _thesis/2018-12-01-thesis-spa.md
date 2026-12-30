@@ -3,6 +3,7 @@ title: Segmentación de imágenes de ultrasonido Intravascular (IVUS) mediante l
 description: Tesis de grado de Luciano de Berecibar, dirigida por la Dra. Mariana del Fresno y el Dr. Lucas Lo Vercio
 header-img: images/tesis-grado/2018-berecibar.jpg
 categories: tesis-grado
+thesis_sort_date: "2018-12-01"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/1da19dac-5bd8-4a28-be31-7bfe9cc1d064).*
 

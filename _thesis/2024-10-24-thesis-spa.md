@@ -3,6 +3,7 @@ title: "Reconstrucción de aneurismas 3D a partir de capturas 2D en varias direc
 description: Tesis de grado de Juan Francisco Herrero, dirigida por el Dr. Ignacio Larrabide y por la Dr. Emmanuel Iarussi
 header-img: images/tesis-grado/2024-herrero.png
 categories: tesis-grado
+thesis_sort_date: "2024-10-24"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/b3e92684-489c-4b4d-a711-e2a9668a416f).*
 

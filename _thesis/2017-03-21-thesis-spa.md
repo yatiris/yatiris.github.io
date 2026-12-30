@@ -3,6 +3,7 @@ title: Ingeniería de descriptores y aprendizaje automático en la segmentación
 description: Tesis doctoral de Lucas Lo Vercio, dirigida por el Dr. Ignacio Larrabide y la Dra. Mariana del Fresno
 header-img: images/tesis-grado/2017-lovercio.png
 categories: tesis-doctorado
+thesis_sort_date: "2017-03-21"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/18bb4da3-4eaf-4daf-afed-6ce6c8d319bb).*
 

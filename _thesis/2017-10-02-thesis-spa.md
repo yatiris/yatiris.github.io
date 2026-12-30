@@ -3,6 +3,7 @@ title: Segmentación del árbol vascular de la retina en angiografías con fluor
 description: Tesis de grado de Mauro Giamberardino y Ariel Borthiry, dirigida por el Dr. José Ignacio Orlando y la Dra. Mariana del Fresno
 header-img: images/tesis-grado/2017-giamberardino.jpg
 categories: tesis-grado
+thesis_sort_date: "2017-10-02"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/bab0f19c-b3f7-448f-8334-a7abdf0882f6).*
 

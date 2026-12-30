@@ -3,6 +3,7 @@ title: Tratamiento virtual de aneurismas cerebrales
 description: Tesis doctoral de Nicolás Dazeo, dirigida por el Dr. Gustavo Boroni y el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2022-dazeo.png
 categories: tesis-doctorado
+thesis_sort_date: "2022-02-24"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/2d54d4d9-8766-4c7d-8059-1d5e6a516baf).*
 
