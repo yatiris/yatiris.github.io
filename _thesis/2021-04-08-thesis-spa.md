@@ -3,6 +3,7 @@ title: Simulación de cámaras estereoscópicas utilizando redes neuronales
 description: Tesis de grado de Rodrigo Cobo, dirigida por el Dr. José Ignacio Orlando y el Dr. Ignacio Larrabide.
 header-img: images/tesis-grado/2021-cobo.png
 categories: tesis-grado
+thesis_sort_date: "2021-03"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/b6408067-2f17-45a0-8c2c-9bce30003ed3).*

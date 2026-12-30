@@ -3,6 +3,7 @@ title: Sistema de carga de imágenes DICOM Web
 description: Tesis de grado de Esteban Di Pietro, dirigida por el Dr. Javier Dottori y el Ing. Nicolás Dazeo
 header-img: images/tesis-grado/2020-dipietro.png
 categories: tesis-grado
+thesis_sort_date: "2020-07-15"
 ---
 *Podés acceder al documento de la tesis [desde este link]https://www.ridaa.unicen.edu.ar/items/60ee978a-14f1-481e-a525-e4a5ad27e9bc).*
 

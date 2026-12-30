@@ -3,6 +3,7 @@ title: Herramienta WEB para la Visualización y Segmentación 3D de Imágenes M�
 description: Tesis de grado de Gustavo Tajes Genga, dirigida por la Dra. Mariana del Fresno y el Dr. Juan D'Amato.
 header-img: images/tesis-grado/2021-genga.png
 categories: tesis-grado
+thesis_sort_date: "2021-09-07"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/b6408067-2f17-45a0-8c2c-9bce30003ed3).*

@@ -3,6 +3,7 @@ title: Desarrollo de herramientas de procesamiento de imágenes para simulación
 description: Tesis de grado de Hernán Claudio Külsgaard, dirigida por el Dr. Ignacio Larrabide y el Ing. Pablo Andrés Rubí
 header-img: images/tesis-grado/2017-kulsgaard.png
 categories: tesis-grado
+thesis_sort_date: "2017-03"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/32194aa7-d2ae-4348-aab5-9ed4d6d40c4e).*

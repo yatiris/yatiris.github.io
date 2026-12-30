@@ -3,6 +3,7 @@ title: Desarrollo de una herramienta web para la gestión y visualización de ar
 description: Tesis de grado de Nicolás Mauro Torres, dirigida por el Dr. Ignacio Larrabide y el Ing. Nicolás Dazeo
 header-img: images/tesis-grado/2019-torres.png
 categories: tesis-grado
+thesis_sort_date: "2019-08-01"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/6728cbe4-4c89-4327-87fc-731307376de8).*
 

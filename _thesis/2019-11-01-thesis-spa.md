@@ -3,6 +3,7 @@ title: Detección automática de estructuras morfológicas mediante aprendizaje 
 description: Tesis de grado de Eugenia Moris, dirigida por el Dr. Ignacio Larrabide y el Dr. Lucas Lo Vercio
 header-img: images/tesis-grado/2019-moris.png
 categories: tesis-grado
+thesis_sort_date: "2019-11-01"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/2ff91d72-9f56-4a8d-b77e-92ecc374994d).*
 

@@ -3,6 +3,7 @@ title: Contribuciones al estudio de la sensibilidad de la morfometría basada en
 description: Tesis doctoral de Delfina Braggio, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2022-braggio.png
 categories: tesis-doctorado
+thesis_sort_date: "2022-05-31"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/c55d19f5-e1b5-4e7a-98d6-38bf14ff1d49).*
 

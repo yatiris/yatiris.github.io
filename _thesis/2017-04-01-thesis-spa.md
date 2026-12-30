@@ -3,6 +3,7 @@ title: Desarrollo y uso de herramientas para la caracterización de morfología 
 description: Tesis de grado de Jacquelina Garrido, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2017-garrido.png
 categories: tesis-grado
+thesis_sort_date: "2017-04-01"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/0501b59c-ef9d-473a-a351-844190342f60).*
 

@@ -88,3 +88,13 @@ description: <Description of project proposal>
 ```
 
 The image should illustrate the topic of the project and the file should be added to `images/tfi/` or `images/phd/`. Set state to `closed` when the project has been assigned to a student. Please bear in mind that these proposals should be in Spanish.
+
+## Thesis listing
+
+In `_thesis/`, set `thesis_sort_date` to the documented defense date in quoted ISO format (`"YYYY-MM-DD"` or `"YYYY-MM"` when only the month is known). If the defense date is unavailable, use the date of the thesis in the institutional repository or the announcement. Keep the filename and `date` when updating the sort date to preserve links.
+
+For a local preview when the legacy GitHub Pages bundle cannot be installed, build the site with a standalone Jekyll 4.3 installation. Run the command below from a directory outside the repository so its legacy Gemfile is not selected.
+
+```sh
+jekyll build --source /path/to/yatiris.github.io --destination /tmp/yatiris-preview
+```

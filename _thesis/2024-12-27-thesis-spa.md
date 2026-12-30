@@ -3,6 +3,7 @@ title:  Adecuaciones experimentales y nuevos enfoques de aprendizaje automático
 description: Tesis doctoral de Eugenia Moris, dirigida por los Doctores Ignacio Larrabide y José Ignacio Orlando 
 header-img: images/tesis-grado/2024_moris.png
 categories: tesis-doctorado
+thesis_sort_date: "2024-12"
 ---
 
 *Podés acceder al documento de la tesis (proximamente)

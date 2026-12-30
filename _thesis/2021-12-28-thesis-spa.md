@@ -3,6 +3,7 @@ title: Herramienta automática para el análisis de sensibilidad en la posición
 description: Tesis de grado de Lucas Telesco, dirigida por el Ing. Nicolás Dazeo y el Dr. Javier Dottori
 header-img: images/tesis-grado/2021-telesco.png
 categories: tesis-grado
+thesis_sort_date: "2021-12-28"
 ---
 
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/0fba16c6-edaa-49bb-b180-1140a63acde8).*

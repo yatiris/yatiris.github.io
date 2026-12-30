@@ -7,9 +7,9 @@ permalink: /thesis/
 
 ### Thesis
 
-Here you can find some of the PhD thesis and final projects of Software Engineering that were done in our group. Most of them are in Spanish.
+Here you can find some of the PhD thesis and final projects of Software Engineering that were done in our group. Most of them are in Spanish. Within each section, entries are ordered newest first by defense date when documented, or by the date of the thesis or announcement when the defense date is unavailable.
 
-{% assign sorted_list_of_thesis = site.thesis | sort: 'date' | reverse %}
+{% assign sorted_list_of_thesis = site.thesis | sort: 'thesis_sort_date', 'first' | reverse %}
 
 ### PhD Thesis
 
@@ -24,7 +24,7 @@ Since we established ourselves as Yatiris in 2014, several PhD students made the
         <a href="{{ post.url | prepend: site.baseurl }}">
             <div class="row">
                 <div class="col-sm-4">
-                    <img src="/{% if post.header-img %}{{ post.header-img }}{% else %}{{ site.header-img }}{% endif %}">
+                    <img src="/{% if post.header-img %}{{ post.header-img }}{% else %}{{ site.header-img }}{% endif %}" alt="{{ post.header-img-alt | escape }}">
                 </div>
                 <div class="col-sm-8">
                     <h5 class="post-title">
@@ -58,7 +58,7 @@ These are just a few of the final project that were made in the lab. If you want
         <a href="{{ post.url | prepend: site.baseurl }}">
             <div class="row">
                 <div class="col-sm-4">
-                    <img src="/{% if post.header-img %}{{ post.header-img }}{% else %}{{ site.header-img }}{% endif %}">
+                    <img src="/{% if post.header-img %}{{ post.header-img }}{% else %}{{ site.header-img }}{% endif %}" alt="{{ post.header-img-alt | escape }}">
                 </div>
                 <div class="col-sm-8">
                     <h5 class="post-title">

@@ -3,6 +3,7 @@ title: Ingeniería de descriptores para la detección automática de vasos sangu
 description: Tesis de grado de Valeria Del Río y Marcos Fracchia, dirigida por el Dr. José Ignacio Orlando y la Dra. Mariana del Fresno
 header-img: images/tesis-grado/2017-delrio.jpg
 categories: tesis-grado
+thesis_sort_date: "2017-04-02"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/4c38c3af-055b-4c65-87cc-393c173e2d76).*
 

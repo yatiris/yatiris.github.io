@@ -3,6 +3,7 @@ title: "Segmentacion de Vasos cerebrales en Imágenes Médicas 3D"
 description: Tesis de grado de Gonzalo Dicosimo, dirigida por el Dr. Ignacio Larrabide y por la Dra. Camila García
 header-img: images/tesis-grado/2024-dicosimo.png
 categories: tesis-grado
+thesis_sort_date: "2024-12-09"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/...).*
 

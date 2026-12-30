@@ -3,6 +3,7 @@ title: "Segmentación de arterias y venas en imágenes de fondo de ojo mediante 
 description: Tesis de grado de Lautaro Gramuglia, dirigida por el Dr. Carlos Bulant y el Dr. José Ignacio Orlando
 header-img: images/tesis-grado/2022-gramuglia.png
 categories: tesis-grado
+thesis_sort_date: "2022-09-09"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/f5113066-06c0-4433-a73f-fea2b03330ab).*
 

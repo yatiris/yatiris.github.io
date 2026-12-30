@@ -3,6 +3,7 @@ title: Técnicas computacionales para la evaluación individualizada de malforma
 description: Tesis doctoral de Camila Garcia, dirigida por el Dr. Ignacio Larrabide
 header-img: images/tesis-grado/2024-Garcia.jpg
 categories: tesis-doctorado
+thesis_sort_date: "2024-07-03"
 ---
 *Podés acceder al documento de la tesis [desde este link](https://www.ridaa.unicen.edu.ar/items/fd6726a1-3500-49bc-8240-7f4b9efadd97).*
 
