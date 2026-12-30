@@ -35,6 +35,12 @@ Take a quick look at the projects and initiatives we are working on:
 
 <br>
 
+### Selected research collaborations
+
+- **UNICEN–Mentice (2024)** — research and development in medical image analysis and computational planning of endovascular procedures, with applications to ANKYRAS. [Institutional announcement](https://exa.unicen.edu.ar/yatiris-anuncia-acuerdo-de-investigacion-y-cooperacion-con-mentice-ab-empresa-sueca-de-analisis-de-imagenes-medicas/).
+- **UNICEN–Retinar (2025)** — university–industry collaboration on AI-assisted diabetic retinopathy screening. [Institutional announcement](https://exa.unicen.edu.ar/firma-de-convenio-entre-unicen-y-retinar/).
+- **Universidad de Limoges / XLIM and Balt (2026)** — research stay of Guillaume Renedo at Yatiris, supervised locally by Ignacio Larrabide, focused on numerical modelling of intraparenchymal haemorrhage and endovascular devices. [Institutional announcement](https://exa.unicen.edu.ar/el-grupo-yatiris-del-pladema-recibe-a-un-doctorando-de-la-universidad-francesa-de-limoges/).
+
 ### Funding
 
 Here you can find the list of grants we got to fund our research.

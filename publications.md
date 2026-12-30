@@ -11,15 +11,29 @@ We try to include links for all of our papers. Some of the links open PDFs, othe
 
 <hr>
 
+### 2026
+
+_Abdominal Ultrasound Simulation from Semantic Labels Using Paired Label-to-Physics-Based Image Translation_<br>
+Santiago Vitale, Duilio Deangeli, Ignacio Larrabide, José Ignacio Orlando<br>
+Annals of Biomedical Engineering. 2026, published online 16 October. ([Article](https://doi.org/10.1007/s10439-026-04411-3))
+
+_Flow diversion in proximal superior cerebellar artery aneurysms: Systematic review of clinical outcomes and exploratory hemodynamic analysis_<br>
+Felipe Ramirez-Velandia, Yew-Weng Fong, Emmanuel O. Mensah, Shashvat Purohit, Pratham B. Bhatt, Nicolás Dazeo, Romina L. Muñoz, Santiago Estevez-Areco, Ignacio Larrabide, Carlos E. Baccin, Justin H. Granstein, Philipp Taussky, Christopher S. Ogilvy<br>
+Neurosurgical Review. 2026, 49(1):475. ([Article](https://doi.org/10.1007/s10143-026-04388-6))
+
+_Semi-supervised multi-task learning for interpretable quality assessment of fundus images_<br>
+Lucas Gabriel Telesco, Danila Nejamkin, Estefanía Mata, Francisco Filizzola, Kevin Wignall, Lucía Franco Troilo, María de los Ángeles Cenoz, Melissa Thompson, Mercedes Leguía, Ignacio Larrabide, José Ignacio Orlando<br>
+Biomedical Signal Processing and Control. 2026, 113:109167. ([Article](https://doi.org/10.1016/j.bspc.2025.109167))
+
 ### 2025
 
 _Improving realism in abdominal ultrasound simulation combining a segmentation‐guided loss and polar coordinates training_<br>
 S Vitale, JI Orlando, E Iarussi, A Díaz, I Larrabide<br>
-Medical Physics. 2025. ([Article](https://doi.org/10.1002/mp.16772))
+Medical Physics. 2025, 52(6):4540–4556. ([Article](https://doi.org/10.1002/mp.17801))
 
 _New insights of the adaptation of flow diverters to the local geometry of vessel in the treatment of intracranial aneurysms_<br>
-Ariá Jaimejuan, Santiago Estevez-Areco, Laura Obradó, Hector Fernandez, Jordi Blasco, Luis San Roman, Juan M. Macho, Demetrius Lopes, Carlos Castaño, Sebastian Remollo, Ignacio Larrabide<br>
-Expert Review of Medical Devices, 2025 (To be published)
+Arià Jaimejuan, Santiago Estevez-Areco, Laura Obradó, Hector Fernandez, Jordi Blasco, Luis San Roman, Juan M. Macho, Demetrius Lopes, Carlos Castaño, Sebastian Remollo, Ignacio Larrabide<br>
+Expert Review of Medical Devices. 2025, 22(4):379–386. ([Article](https://doi.org/10.1080/17434440.2025.2478247))
 
 _The impact of pre-treatment aneurysm angulation. What happens with WEB devices at follow-up?_<br>
 Romina Muñoz, Nicolás Dazeo, Camila García, Kevin Janot, Nourou Dine Adeniran Bankole, Ana Paula Narata, Aymeric Rouchaud, Ignacio Larrabide<br>
@@ -27,11 +41,11 @@ interventional neuroradiology. 2025 ([Article](https://doi.org/10.1177/159101992
 
 _Advancing flow diverter porosity assessment: what can it tell us about occlusion rates?_<br>
 Santiago Estevez-Areco, Laura Obradó, Romina Muñoz, Ignacio Larrabide<br>
-Expert Review of Medical Devices. 2025 ([Article](https://doi.org/10.1080/17434440.2025.2464177))
+Expert Review of Medical Devices. 2025, 22(3):169–171 (Editorial). ([Article](https://doi.org/10.1080/17434440.2025.2464177))
 
 _A Self-supervised Deep Learning Model for Diagonal Sulcus Detection with Limited Labeled Data_<br>
 Delfina Braggio, Hernán Külsgaard, Mariana Vallejo-Azar, Mariana Bendersky, Paula González, Lucía Alba-Ferrara, José Ignacio Orlando, Ignacio Larrabide<br>
-Neuroinformatics. 2025 ([Article](https://doi.org/10.1007/s12021-024-09700-7))
+Neuroinformatics. 2025, 23(1):13. ([Article](https://doi.org/10.1007/s12021-024-09700-7))
 
 ### 2024
 
@@ -46,11 +60,11 @@ Romina Muñoz, Nicolás Dazeo, Santiago Estevez‑Areco, Kevin Janot, Ana Paula 
 
 _Computer Aided Intracranial Aneurysm Treatment Based on 2D/3D Mapping, Virtual Deployment and Online Distal Marker Detection_<br>
 Nicolas Dazeo, José Ignacio Orlando, Camila García, Romina Muñoz, Laura Obrado, Hector Fernandez, Jordi Blasco, Luis San Román, Juan M Macho, Andreas Ding, Raphael Utz, Ignacio Larrabide<br>
-Cardiovascular Engineering and Technology. 2024 ([Article](https://doi.org/10.1007/s13239-024-00745-y))
+Cardiovascular Engineering and Technology. 2024, 15(6):691–703. ([Article](https://doi.org/10.1007/s13239-024-00745-y))
 
 _Semi-supervised learning with Noisy Students improves domain generalization in optic disc and cup segmentation in uncropped fundus images_<br>
 Eugenia Moris, Ignacio Larrabide, José Ignacio Orlando<br>
-Proceedings of Machine Learning Research. 2024 ([Article](https://proceedings.mlr.press/v250/moris24a.html))
+7th International Conference on Medical Imaging with Deep Learning (MIDL), Proceedings of Machine Learning Research 250:1056–1072. 2024 ([Article](https://proceedings.mlr.press/v250/moris24a.html))
 
 _Anomaly guided segmentation: Introducing semantic context for lesion segmentation in retinal OCT using weak context supervision from anomaly detection_<br>
 Phillip Seeböck, J. I. Orlando, M. Michl, J. Mai, U. Schmidt-Erfurth, H. Bogunović, H<br>
@@ -68,7 +82,7 @@ Medical Image Analysis. 2023 ([Article](https://doi.org/10.1016/j.media.2023.102
 
 _Comparative Study of Automated Algorithms for Brain Arteriovenous Malformation Nidus Extent Identification Using 3DRA_<br>
 C. García, A. P. Narata, J. Liu, Y. Fang, I. Larrabide<br>
-Cardiovascular Engineering and Technology. 2023 ([Article](https://doi.org/10.1007/s13239-023-00688-w))
+Cardiovascular Engineering and Technology. 2023, 14(6):801–809. ([Article](https://doi.org/10.1007/s13239-023-00688-w))
 
 _Evaluating sleep-stage classification: how age and early-late sleep affects classification performance_<br>
 Eugenia Moris, Ignacio Larrabide<br>
@@ -133,7 +147,7 @@ Matemática Aplicada, Computacional e Industrial (MACI) 8, 693-696, 2021 ([Artic
 
 _Intra-saccular device modeling for treatment planning of intracranial aneurysms: from morphology to hemodynamics._<br>
 N. Dazeo*, R. Muñoz*, A. P. Narata, H. Fernandez, and I. Larrabide. <br>
-International Journal of Computer Assisted Radiology and Surgery, 2021 ([Article](https://doi.org/10.1007/s11548-021-02427-9))
+International Journal of Computer Assisted Radiology and Surgery. 2021, 16(10):1663–1673. ([Article](https://doi.org/10.1007/s11548-021-02427-9))
 
 _Simultaneous assessment of coronary stenosis relevance with automated computed tomography angiography and intravascular ultrasound analyses and fractional flow reserve_<br>
 PJ Blanco, C.A. Bulant, C.G. Bezerra, P.A. Lemos, and H.M García-García. <br>
@@ -293,9 +307,9 @@ _Sistema para el estudio de la evolución geométrica de la aorta en tratamiento
 Ramiro Diaz, Bruno Rudenick, Mariana del Fresno, Mariano Casciaro, Salma El-Batti, Jean Marc Alsac, Damian Craiem.<br>
 Mecánica Computacional, 2018 ([Article](https://cimec.org.ar/~mstorti/MECOM2018/paper-5851.pdf))
 
-_Effects on abdominal aorta fluid dynamics following the implantation of grafts based on endovascular aneurysm sealing system_<br>
+_Effects on Aortoiliac Fluid Dynamics After Endovascular Sealing of Abdominal Aneurysms_<br>
 M. E. Casciaro, Javier Dottori, S. El-Batti, J.-M. Alsac, E. Mousseaux, Ignacio Larrabide and D. Craiem<br>
-Journal of Endovascular Surgery, 2018 ([Article](https://doi.org/10.1177/1538574418791059))
+Vascular and Endovascular Surgery. 2018, 52(8):621–628. ([Article](https://doi.org/10.1177/1538574418791059))
 
 _A comparative study of Porous Medium CFD Models for Flow Diverter stents: advantages and short-comings_<br> 
 Nicolás Dazeo, Javier Dottori, Gustavo Boroni, Ignacio Larrabide. <br>
